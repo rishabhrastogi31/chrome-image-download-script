@@ -1,2 +1,2 @@
 # chrome-image-download-script
-download iamges
+to download images apste this in chrome tab
